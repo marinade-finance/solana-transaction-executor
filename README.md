@@ -63,3 +63,13 @@ attempt (`next_rate`). Use it for idempotent instructions only.
 
 Tests against a local Surfpool 1.6.1 (offline, 50 ms slots) are ignored by default:
 `SURFPOOL=<binary> cargo test --test surfpool -- --ignored`.
+
+For executor depending on various versions of Solana,
+refer to tags.
+
+* [`solana-1.14.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-1.14.x)
+* [`solana-1.18.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-1.18.x)
+* [`solana-2.2.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-2.2.x)
+* [`solana-2.3.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-2.3.x)
+* [`solana-3.0.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-3.0.x)
+* [`solana-4.3.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-4.3.x) (currently in `master` branch)
