@@ -8,9 +8,7 @@ simulation unless it is `sent_before`; a re-signed attempt should leave it unset
 state is checked before a fee is paid again.
 A caller resuming after a crash yields its persisted attempts first with `sent_before`: each is
 watched, resent as is while its blockhash is valid, and held until its expiry is proven before the
-next attempt is pulled, so it is never replaced while it may still land. The
-`solana-to-4.x` line uses the Solana 4.x crates and sends legacy and v1 transactions;
-`solana-3.0.x` stays for its users.
+next attempt is pulled, so it is never replaced while it may still land.
 
 - **Retry after expiry** — an unconfirmed attempt is rebuilt only once the block height passed its
   last valid block height and the ledger history knows none of the sent attempts, so two attempts
@@ -64,11 +62,12 @@ attempt (`next_rate`). Use it for idempotent instructions only.
 Tests against a local Surfpool 1.6.1 (offline, 50 ms slots) are ignored by default:
 `SURFPOOL=<binary> cargo test --test surfpool -- --ignored`.
 
-For the executor version compatible with different Solana versions, see the tags below.
+`master` uses the Solana 4.x crates and sends legacy and v1 transactions.
+Each Solana version the executor supports has a tag:
 
 * [`solana-1.14.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-1.14.x)
 * [`solana-1.18.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-1.18.x)
 * [`solana-2.2.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-2.2.x)
 * [`solana-2.3.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-2.3.x)
 * [`solana-3.0.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-3.0.x)
-* [`solana-4.3.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-4.3.x) (currently in `master` branch)
+* [`solana-4.3.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-4.3.x) (`master`)
