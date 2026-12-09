@@ -69,5 +69,5 @@ Each Solana version the executor supports has a tag:
 * [`solana-1.18.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-1.18.x)
 * [`solana-2.2.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-2.2.x)
 * [`solana-2.3.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-2.3.x)
-* [`solana-3.0.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-3.0.x)
+* [`solana-3.0.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-3.0.x) (solana-sdk 3.0, solana-client 3.1)
 * [`solana-4.3.x`](https://github.com/marinade-finance/solana-transaction-executor/releases/tag/solana-4.3.x) (`master`)
