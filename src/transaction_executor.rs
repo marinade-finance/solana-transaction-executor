@@ -58,6 +58,10 @@ impl TransactionExecutor {
 
                 let mut failed_signatures = vec![];
                 let pending_signatures = signatures.read().await.clone();
+                // RPC rejects an empty list with -32602.
+                if pending_signatures.is_empty() {
+                    continue;
+                }
                 let statuses = match signature_statuses_provider
                     .get_signature_statuses(&pending_signatures)
                     .await
